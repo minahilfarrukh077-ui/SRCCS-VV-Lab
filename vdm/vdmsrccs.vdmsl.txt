@@ -1,0 +1,15 @@
+class SRCCS
+
+functions
+
+detectTrain: real -> bool
+detectTrain(distance) ==
+  return distance <= 1000;
+
+controlBarrier: bool -> seq of char
+controlBarrier(trainDetected) ==
+  if trainDetected
+  then "CLOSED"
+  else "OPEN";
+
+end SRCCS

@@ -1,0 +1,9 @@
+[STATE] ::= Idle | Approaching | Closed | Emergency
+
+SRCCS
+state: STATE
+trainDetected: ℕ
+barrierOpen: BOOL
+
+Invariant
+trainDetected > 0 ⇒ barrierOpen = FALSE
