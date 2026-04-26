@@ -13,3 +13,7 @@ controlBarrier(trainDetected) ==
   else "OPEN";
 
 end SRCCS
+
+
+
+
