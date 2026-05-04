@@ -1,0 +1,19 @@
+Defects in given requirement:
+
+1. "quickly" is ambiguous (time not defined)
+2. "nearby" is unclear (distance not defined)
+
+Refined Requirements
+R1: If train is within 1000 meters, warning lights must turn ON within 2 seconds
+R2: Barrier must close within 5 seconds after train detection
+R3: Barrier must remain closed until train leaves detection area
+
+
+
+
+
+
+
+
+
+

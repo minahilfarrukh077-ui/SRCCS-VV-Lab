@@ -1,0 +1,6 @@
+| Req ID | Method | Result | Notes |
+|--------|--------|--------|------|
+| R1 | Z | Pass | Barrier closes when train detected |
+| R2 | VDM | Pass | controlBarrier working correctly |
+| R3 | Alloy | Pass | No unsafe state found |
+
